@@ -1,0 +1,4 @@
+root ::= "{" ws "\"grade\"" ws ":" ws grade ws "," ws "\"reason\"" ws ":" ws string ws "}"
+grade ::= "\"好\"" | "\"一般\"" | "\"差\""
+string ::= "\"" ( [^"\\] | "\\" ( ["\\/bfnrt] | "u" [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] [0-9a-fA-F] ) )* "\""
+ws ::= [ \t\n]*
