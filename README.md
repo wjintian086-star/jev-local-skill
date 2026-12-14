@@ -114,3 +114,7 @@ open SKILL.md   # 或直接在 GitHub 上读
 ## License
 
 文档内容采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；文中引用的脚本可自由用于商业与非商业场景。
+
+---
+
+> v2：判断层的道德判定基准（三档 69.3%，含 210 条标注数据）→ [v2/](./v2/)
